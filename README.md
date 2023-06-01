@@ -18,7 +18,7 @@ I'm a graduate in Information Technology from the Universidad Autónoma de Nuevo
 [![YouTube Channel Subscribers](https://img.shields.io/youtube/channel/subscribers/UCvu9lyZixV1Ob06Wvh0dnNw?style=social)](https://www.youtube.com/c/FernandoDilland) [![YouTube Channel Views](https://img.shields.io/youtube/channel/views/UCvu9lyZixV1Ob06Wvh0dnNw?style=social)](https://www.youtube.com/c/FernandoDilland)
 
 
-## 📬 Get in touch
+## Get in touch
 
 - LinkedIn: [linkedin.com/in/fernandodilland](https://www.linkedin.com/in/fernandodilland/)
 - Instagram: [instagram.com/fernandodilland](https://www.instagram.com/fernandodilland/)
