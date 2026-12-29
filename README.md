@@ -15,7 +15,7 @@ I'm a graduate in Information Technology from the Universidad Autónoma de Nuevo
 [![YouTube Channel Views](https://img.shields.io/youtube/channel/views/UCvu9lyZixV1Ob06Wvh0dnNw?style=social)](https://www.youtube.com/c/FernandoDilland)
 
 ## Projects (public)
-- [Haz tu Código QR](https://hazqr.com/) Website that generates QR codes, available on [GitHub](https://github.com/fernandodilland/hazqr).
+- [Haz tu Código QR](https://qr.fernandodilland.com/) Free QR code generator with styles, colors and logo, available on [GitHub](https://github.com/fernandodilland/hazqr).
 
 ### Rust libraries
 Free, documented and under the MIT license.
