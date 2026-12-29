@@ -17,6 +17,33 @@ I'm a graduate in Information Technology from the Universidad Autónoma de Nuevo
 ## Projects (public)
 - [Haz tu Código QR](https://hazqr.com/) Website that generates QR codes, available on [GitHub](https://github.com/fernandodilland/hazqr).
 
+### Rust libraries
+Free, documented and under the MIT license.
+
+**Performance**
+- [evenbench](https://github.com/fernandodilland/evenbench) Fair performance comparisons, with a verdict only when the data supports it.
+- [snugpress](https://github.com/fernandodilland/snugpress) Compresses API responses with less CPU, by using the fact that their size is already known.
+
+**Valkey and Redis**
+- [tandem-cache](https://github.com/fernandodilland/tandem-cache) Memory and Valkey or Redis working as one cache that stays up to date.
+- [acl-scout](https://github.com/fernandodilland/acl-scout) Watches the commands of an application and writes the smallest ACL that allows them.
+- [valkey-footprint](https://github.com/fernandodilland/valkey-footprint) Shows which keys use the memory of a server, and which ones never expire.
+- [fake-valkey](https://github.com/fernandodilland/fake-valkey) A server for tests that runs in the same process, with a clock you control.
+
+**APIs and HTTP**
+- [openapi-gauntlet](https://github.com/fernandodilland/openapi-gauntlet) Checks that an axum or tower service does what its OpenAPI document says.
+- [sse-resume](https://github.com/fernandodilland/sse-resume) Server-Sent Events that continue where they left off after a reconnection.
+- [prefer-header](https://github.com/fernandodilland/prefer-header) Parses the HTTP `Prefer` header, as defined in RFC 7240.
+- [counter-check](https://github.com/fernandodilland/counter-check) A second, different check of requests that your endpoints have already accepted.
+
+**Images**
+- [photo-gate](https://github.com/fernandodilland/photo-gate) Detects blurry, dark, small or over-compressed photos without a model.
+- [product-trim](https://github.com/fernandodilland/product-trim) Trims the plain background of a product photo and centers it.
+
+**Mexico**
+- [sat-descarga-masiva](https://github.com/fernandodilland/sat-descarga-masiva) Client for the web service of SAT to download invoices (CFDI) in bulk.
+- [banxico-cep](https://github.com/fernandodilland/banxico-cep) Reads the receipt of a SPEI transfer and compares it with the expected payment.
+
 ## Latest YouTube videos (spanish)
 <!-- BEGIN YOUTUBE-CARDS -->
 [![Almacenar y servir binarios desde servidor o bucket y caché](https://ytcards.demolab.com/?id=vHdU0-Csnpk&title=Almacenar+y+servir+binarios+desde+servidor+o+bucket+y+cach%C3%A9&lang=en&timestamp=1756134085&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "Almacenar y servir binarios desde servidor o bucket y caché")](https://www.youtube.com/watch?v=vHdU0-Csnpk)
