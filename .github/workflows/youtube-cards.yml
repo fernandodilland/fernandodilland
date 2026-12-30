@@ -1,8 +1,8 @@
 name: GitHub Readme YouTube Cards
 on:
   schedule:
-    # Runs every day at 12:00
-    - cron: "0 12 * * *"
+    # Runs every day at 12:30 UTC, after the video of the day is out
+    - cron: "30 12 * * *"
   workflow_dispatch:
 
 jobs:
@@ -15,4 +15,5 @@ jobs:
     steps:
       - uses: DenverCoder1/github-readme-youtube-cards@main
         with:
-          channel_id: UCvu9lyZixV1Ob06Wvh0dnNw
+          # The channel's own playlist of full videos (UULF + channel ID), without Shorts
+          playlist_id: UULFvu9lyZixV1Ob06Wvh0dnNw
